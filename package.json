@@ -14,7 +14,7 @@
     "sync-prompt-doc": "node tools/sync-prompt-doc.mjs"
   },
   "devDependencies": {
-    "axe-core": "4.10.2",
+    "axe-core": "4.14.1",
     "mammoth": "1.8.0",
     "pdfjs-dist": "3.11.174"
   }
